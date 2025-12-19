@@ -1,0 +1,18 @@
+# Datasets (keep large dataset directories out of the repo)
+Roof-Seg-2-3/
+Roof and gutter segmentation.v5i.yolov8/
+
+# Local virtual environments / vendor libs
+tf/
+.venv/
+
+# Notebook and Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Large trained models
+unet_roof_best.keras
+
+# Environment files
+.env

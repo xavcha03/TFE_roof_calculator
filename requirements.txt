@@ -1,0 +1,7 @@
+numpy<2
+seaborn
+matplotlib
+pandas
+scikit-learn
+tqdm
+ipykernel
