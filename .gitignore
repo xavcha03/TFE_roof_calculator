@@ -1,18 +1,103 @@
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+tf/
+
+# ============================================
+# Jupyter Notebooks
+# ============================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ============================================
 # Datasets (keep large dataset directories out of the repo)
+# ============================================
+data/
 Roof-Seg-2-3/
 Roof and gutter segmentation.v5i.yolov8/
 
-# Local virtual environments / vendor libs
-tf/
-.venv/
+# ============================================
+# Models (trained models are too large)
+# ============================================
+models/
+*.keras
+*.h5
+*.pb
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.weights
+checkpoints/
 
-# Notebook and Python caches
-.ipynb_checkpoints/
-__pycache__/
-*.pyc
-
-# Large trained models
-unet_roof_best.keras
-
-# Environment files
+# ============================================
+# Environment & Config
+# ============================================
 .env
+.env.local
+.env.*.local
+*.env
+
+# ============================================
+# IDE & Editors
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ============================================
+# Docker
+# ============================================
+.dockerignore
+
+# ============================================
+# Logs & Temporary files
+# ============================================
+*.log
+*.tmp
+*.temp
+logs/
+temp/
+tmp/
+
+# ============================================
+# Test files & Photos
+# ============================================
+photo_test/
+test_images/
+
+# ============================================
+# Outputs & Results
+# ============================================
+outputs/
+results/
+*.png
+*.jpg
+*.jpeg
+!frontend/public/*.png
+!frontend/public/*.jpg
+!frontend/public/*.jpeg
+
+# ============================================
+# Datasets spécifiques
+# ============================================
+Roof-Seg-2-3/
+"Roof and gutter segmentation.v5i.yolov8/"

@@ -1,0 +1,75 @@
+{
+  "images": [
+    {
+      "filename": "1.png",
+      "path": "test_images/1.png",
+      "exif_complete": false,
+      "missing_tags": [
+        "Focale (FocalLength ou FocalLengthIn35mmFilm)",
+        "Date de prise de vue (DateTimeOriginal) - recommandé"
+      ],
+      "critical_exif": {
+        "Image Width": "2085",
+        "Image Height": "979"
+      },
+      "all_exif": {
+        "Image Width": "2085",
+        "Image Height": "979",
+        "Image Format": "PNG",
+        "Image Mode": "RGBA"
+      }
+    },
+    {
+      "filename": "2.png",
+      "path": "test_images/2.png",
+      "exif_complete": false,
+      "missing_tags": [
+        "Focale (FocalLength ou FocalLengthIn35mmFilm)",
+        "Date de prise de vue (DateTimeOriginal) - recommandé"
+      ],
+      "critical_exif": {
+        "Image Width": "2274",
+        "Image Height": "1028"
+      },
+      "all_exif": {
+        "Image Width": "2274",
+        "Image Height": "1028",
+        "Image Format": "PNG",
+        "Image Mode": "RGBA"
+      }
+    },
+    {
+      "filename": "3.png",
+      "path": "test_images/3.png",
+      "exif_complete": false,
+      "missing_tags": [
+        "Focale (FocalLength ou FocalLengthIn35mmFilm)",
+        "Date de prise de vue (DateTimeOriginal) - recommandé"
+      ],
+      "critical_exif": {
+        "Image Width": "2167",
+        "Image Height": "995"
+      },
+      "all_exif": {
+        "Image Width": "2167",
+        "Image Height": "995",
+        "Image Format": "PNG",
+        "Image Mode": "RGBA"
+      }
+    }
+  ],
+  "summary": {
+    "total_images": 3,
+    "complete_exif": 0,
+    "incomplete_exif": 3,
+    "missing_exif": 0
+  },
+  "consistency": {
+    "consistent_camera": true,
+    "consistent_resolution": false,
+    "consistent_focal": true,
+    "issues": [
+      "Plusieurs résolutions détectées: 2085x979, 2274x1028, 2167x995"
+    ]
+  }
+}

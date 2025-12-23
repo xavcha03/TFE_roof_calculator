@@ -5,3 +5,8 @@ pandas
 scikit-learn
 tqdm
 ipykernel
+flask
+flask-cors
+pillow
+opencv-python-headless
+exifread

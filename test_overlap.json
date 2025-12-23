@@ -1,0 +1,65 @@
+{
+  "image_pairs": [
+    {
+      "image1": "frame_001091_212328.jpg",
+      "image2": "frame_001148_211836.jpg",
+      "overlap_ratio": 0.576,
+      "overlap_percent": 57.6,
+      "num_matches": 144,
+      "is_reliable": true,
+      "has_sufficient_overlap": false
+    },
+    {
+      "image1": "frame_001148_211836.jpg",
+      "image2": "frame_001177_212335.jpg",
+      "overlap_ratio": 0.992,
+      "overlap_percent": 99.2,
+      "num_matches": 248,
+      "is_reliable": true,
+      "has_sufficient_overlap": true
+    },
+    {
+      "image1": "frame_001177_212335.jpg",
+      "image2": "frame_001315_212008.jpg",
+      "overlap_ratio": 0.56,
+      "overlap_percent": 56.0,
+      "num_matches": 140,
+      "is_reliable": true,
+      "has_sufficient_overlap": false
+    },
+    {
+      "image1": "frame_001315_212008.jpg",
+      "image2": "frame_001348_212341.jpg",
+      "overlap_ratio": 1.0,
+      "overlap_percent": 100.0,
+      "num_matches": 292,
+      "is_reliable": true,
+      "has_sufficient_overlap": true
+    },
+    {
+      "image1": "frame_001348_212341.jpg",
+      "image2": "frame_001472_212032.jpg",
+      "overlap_ratio": 0.596,
+      "overlap_percent": 59.6,
+      "num_matches": 149,
+      "is_reliable": true,
+      "has_sufficient_overlap": false
+    },
+    {
+      "image1": "frame_001472_212032.jpg",
+      "image2": "frame_003495_212358.jpg",
+      "overlap_ratio": 0.524,
+      "overlap_percent": 52.4,
+      "num_matches": 131,
+      "is_reliable": true,
+      "has_sufficient_overlap": false
+    }
+  ],
+  "summary": {
+    "total_pairs": 6,
+    "pairs_with_sufficient_overlap": 2,
+    "pairs_with_insufficient_overlap": 4,
+    "pairs_unreliable": 0,
+    "min_overlap": 0.6
+  }
+}

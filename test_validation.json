@@ -1,0 +1,662 @@
+{
+  "images": [
+    {
+      "filename": "frame_001221_213920.jpg",
+      "path": "test_images/frame_001221_213920.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 96.26 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 96.26,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.6480209538966,
+          "overexposed_ratio": 1.2056327160493827e-06,
+          "underexposed_ratio": 8.43942901234568e-07,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 46.27,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001226_213923.jpg",
+      "path": "test_images/frame_001226_213923.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 90.50 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 90.5,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.43968677662036,
+          "overexposed_ratio": 6.028163580246913e-07,
+          "underexposed_ratio": 4.701967592592593e-06,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 46.46,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001231_213926.jpg",
+      "path": "test_images/frame_001231_213926.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 96.92 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 96.92,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.21094184027777,
+          "overexposed_ratio": 1.0850694444444444e-06,
+          "underexposed_ratio": 1.9290123456790124e-06,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 46.58,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001236_213927.jpg",
+      "path": "test_images/frame_001236_213927.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 91.79 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 91.79,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.33875964506174,
+          "overexposed_ratio": 1.5673225308641974e-06,
+          "underexposed_ratio": 2.290702160493827e-06,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 46.65,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001241_213928.jpg",
+      "path": "test_images/frame_001241_213928.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 91.60 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 91.6,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.38685221354166,
+          "overexposed_ratio": 1.2056327160493827e-06,
+          "underexposed_ratio": 3.2552083333333335e-06,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 46.68,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001246_213929.jpg",
+      "path": "test_images/frame_001246_213929.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 99.01 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 99.01,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.1674750434028,
+          "overexposed_ratio": 7.233796296296296e-07,
+          "underexposed_ratio": 3.0140817901234566e-06,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 46.8,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001251_213930.jpg",
+      "path": "test_images/frame_001251_213930.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 90.06 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 90.06,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.27354431905863,
+          "overexposed_ratio": 1.2056327160493827e-06,
+          "underexposed_ratio": 6.148726851851852e-06,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 46.98,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001256_213934.jpg",
+      "path": "test_images/frame_001256_213934.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 92.58 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 92.58,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 139.95279019579476,
+          "overexposed_ratio": 1.326195987654321e-06,
+          "underexposed_ratio": 3.7374614197530865e-06,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 47.21,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001261_213935.jpg",
+      "path": "test_images/frame_001261_213935.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 88.60 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 88.6,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 139.94443564332562,
+          "overexposed_ratio": 1.0850694444444444e-06,
+          "underexposed_ratio": 6.26929012345679e-06,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 47.46,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001266_213936.jpg",
+      "path": "test_images/frame_001266_213936.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 89.75 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 89.75,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 139.83554916570216,
+          "overexposed_ratio": 7.233796296296296e-07,
+          "underexposed_ratio": 3.375771604938272e-06,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 47.6,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001271_213937.jpg",
+      "path": "test_images/frame_001271_213937.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 93.81 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 93.81,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 139.68950532889662,
+          "overexposed_ratio": 4.822530864197531e-07,
+          "underexposed_ratio": 4.219714506172839e-06,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 47.59,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001276_213938.jpg",
+      "path": "test_images/frame_001276_213938.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 88.08 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 88.08,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.1719356433256,
+          "overexposed_ratio": 8.43942901234568e-07,
+          "underexposed_ratio": 3.375771604938272e-06,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 47.45,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001281_213940.jpg",
+      "path": "test_images/frame_001281_213940.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 88.05 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 88.05,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.58238594714507,
+          "overexposed_ratio": 1.326195987654321e-06,
+          "underexposed_ratio": 1.326195987654321e-06,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 47.55,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001286_213941.jpg",
+      "path": "test_images/frame_001286_213941.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 87.74 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 87.74,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.56705439814814,
+          "overexposed_ratio": 4.822530864197531e-07,
+          "underexposed_ratio": 6.028163580246913e-07,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 47.55,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001291_213943.jpg",
+      "path": "test_images/frame_001291_213943.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 91.75 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 91.75,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.64680555555555,
+          "overexposed_ratio": 4.822530864197531e-07,
+          "underexposed_ratio": 6.028163580246913e-07,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 47.63,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001296_213944.jpg",
+      "path": "test_images/frame_001296_213944.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 85.54 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 85.54,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.71078751929014,
+          "overexposed_ratio": 6.028163580246913e-07,
+          "underexposed_ratio": 6.028163580246913e-07,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 47.72,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001301_213946.jpg",
+      "path": "test_images/frame_001301_213946.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 88.29 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 88.29,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.84498070987655,
+          "overexposed_ratio": 6.028163580246913e-07,
+          "underexposed_ratio": 7.233796296296296e-07,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 47.85,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001306_213947.jpg",
+      "path": "test_images/frame_001306_213947.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 85.99 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 85.99,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.79222716531635,
+          "overexposed_ratio": 4.822530864197531e-07,
+          "underexposed_ratio": 1.4467592592592592e-06,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 47.86,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    },
+    {
+      "filename": "frame_001311_213949.jpg",
+      "path": "test_images/frame_001311_213949.jpg",
+      "is_valid": false,
+      "issues": [
+        "Image floue (netteté: 89.64 < 100)"
+      ],
+      "metrics": {
+        "resolution": {
+          "width": 3840,
+          "height": 2160,
+          "megapixels": 8.29,
+          "is_ok": true
+        },
+        "sharpness": {
+          "value": 89.64,
+          "is_ok": false,
+          "threshold": 100.0
+        },
+        "exposure": {
+          "mean_brightness": 140.77952269000772,
+          "overexposed_ratio": 6.028163580246913e-07,
+          "underexposed_ratio": 1.326195987654321e-06,
+          "is_overexposed": false,
+          "is_underexposed": false,
+          "is_ok": true
+        },
+        "contrast": {
+          "value": 47.87,
+          "is_ok": true,
+          "threshold": 20.0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total_images": 19,
+    "valid_images": 0,
+    "invalid_images": 19,
+    "issues_count": {
+      "resolution": 0,
+      "sharpness": 19,
+      "overexposure": 0,
+      "underexposure": 0,
+      "contrast": 0
+    }
+  }
+}
